@@ -23,6 +23,8 @@
     val steelblock = <RotaryCraft:rotarycraft_block_deco>;
     val copper = <ore:ingotCopper>;
     val iron = <minecraft:iron_ingot>;
+    val soul_shard = <AWWayofTime:bloodMagicBaseItems:29>;
+    val life_shard = <AWWayofTime:bloodMagicBaseItems:28>;
 
 #removals
     
@@ -147,9 +149,9 @@
 
     #philosophers stone
          recipes.addShaped(<ProjectE:item.pe_philosophers_stone>.withTag({}),[
-        [<Thaumcraft:ItemResource:14>, <minecraft:stick>, <Thaumcraft:ItemResource:14>],
-        [<minecraft:stick>, <minecraft:nether_star>, <minecraft:stick>],
-        [<Thaumcraft:ItemResource:14>, <minecraft:stick>, <Thaumcraft:ItemResource:14>]]);
+        [<minecraft:blaze_rod>, <Thaumcraft:ItemResource:14>, <minecraft:blaze_rod>],
+        [<Thaumcraft:ItemResource:14>, <minecraft:nether_star>, <Thaumcraft:ItemResource:14>],
+        [<minecraft:blaze_rod>, <Thaumcraft:ItemResource:14>, <minecraft:blaze_rod>]]);
 
     #water from evertide
         recipes.addShapeless(<minecraft:water_bucket>, [<ProjectE:item.pe_evertide_amulet>, <minecraft:bucket>]);
