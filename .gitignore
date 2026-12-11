@@ -36,6 +36,7 @@ options.txt
 optionsof.txt
 optionsshaders.txt
 saves/
+!saves/NEI/global/resets.ini
 screenshots/
 servers.dat
 settings.rtg
@@ -74,7 +75,6 @@ config/MouseTweaks.cfg
 config/InvTweaks.cfg
 config/ChanceCubes/CustomRewards/Resourcepack/CustomSounds-Resourcepack.zip
 config/NEI/bookmarks.ini
-
 config/NEI/bookmarks.ini
 config/ChanceCubes/CustomRewards/Resourcepack/CustomSounds-Resourcepack.zip
 config/AppliedEnergistics2/recipes
