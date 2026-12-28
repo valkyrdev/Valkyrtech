@@ -44,6 +44,9 @@ recipes.addShaped(<minecraft:enchanted_book>.withTag({StoredEnchantments: [{lvl:
             [<ore:shardCrystal>, <ore:shardCrystal>, <ore:shardCrystal>],
             [<ore:shardCrystal>, <minecraft:book>, <ore:shardCrystal>],
             [<ore:shardCrystal>, <ore:shardCrystal>, <ore:shardCrystal>]]);
-   
 
+recipes.addShapeless(<harvestcraft:doughItem>, [<ore:listAllwater>, <harvestcraft:mixingbowlItem>, <ore:dustSalt>, <RotaryCraft:rotarycraft_item_powders:9>]);
 
+recipes.addShapeless(<minecraft:slime_ball>, [<ore:listAllwater>, <harvestcraft:doughItem>, <minecraft:dye:10>]);
+
+recipes.addShapeless(<minecraft:magma_cream>, [<harvestcraft:doughItem>, <minecraft:dye:10>, <minecraft:blaze_powder>]);
